@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudioWeb Digital | Criação de Sites, Lojas Virtuais e Presença Digital</title>
+  <meta name="description" content="Criação de sites profissionais, landing pages, lojas virtuais, SEO básico, identidade visual e manutenção mensal para negócios e profissionais." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="produtos.css" />
+
+  <link rel="icon" type="image/png" href="logotipo.jpeg.png">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+  <img src="logotipo.jpeg.png" alt="Logo StudioWeb Digital" class="brand-logo" />
+  <span class="js-brand-name">StudioWeb Digital</span>
+</a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#planos">Planos</a>
+        <a href="#sobre">Sobre mim</a>
+        <a href="#contato" class="btn btn-primary btn-nav">Pedir Orçamento</a>
+      </nav>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Abrir menu">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO / HOME -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-tag">🚀 Sites rápidos, modernos e prontos para vender</div>
+        <h1>Transforme visitantes em clientes com um <span>site profissional</span></h1>
+        <p>
+          Desenvolvo sites institucionais, landing pages de alta conversão e lojas virtuais completas — com design moderno, integração com WhatsApp, SEO básico e suporte contínuo para você focar no seu negócio.
+        </p>
+        <div class="hero-actions">
+          <a href="#planos" class="btn btn-primary">Ver Pacotes e Preços</a>
+          <a href="#portfolio" class="btn btn-outline">Ver Exemplos Prontos</a>
+        </div>
+        <div class="hero-metrics">
+          <div class="metric">
+            <strong>3 a 7 dias</strong>
+            <span>Prazo médio de entrega</span>
+          </div>
+          <div class="metric">
+            <strong>100% Responsivo</strong>
+            <span>Perfeito no celular e PC</span>
+          </div>
+          <div class="metric">
+            <strong>Suporte Direto</strong>
+            <span>Atendimento sem burocracia</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="mockup-bar">
+          <span class="dot r"></span>
+          <span class="dot y"></span>
+          <span class="dot g"></span>
+          <div class="mockup-url">https://suaempresa.com.br</div>
+        </div>
+        <div class="mockup-body">
+          <div class="mockup-hero-box">
+            <span class="badge-green">● Online e indexado no Google</span>
+            <h3>Sua empresa aberta 24h por dia na internet</h3>
+            <p>Página rápida com botão direto para o seu WhatsApp e estrutura pensada para passar confiança imediata.</p>
+          </div>
+          <div class="mockup-mini-grid">
+            <div class="mini-tile">
+              <strong>⚡ Velocidade</strong>
+              <span>Carregamento otimizado</span>
+            </div>
+            <div class="mini-tile">
+              <strong>💬 WhatsApp</strong>
+              <span>Atendimento em 1 clique</span>
+            </div>
+            <div class="mini-tile">
+              <strong>🔍 SEO Básico</strong>
+              <span>Encontrado no Google</span>
+            </div>
+            <div class="mini-tile">
+              <strong>🔒 Segurança</strong>
+              <span>Certificado SSL ativo</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section id="servicos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">Catálogo de Soluções</span>
+        <h2>Tudo o que seu negócio precisa para vender online</h2>
+        <p>Desde a criação do seu primeiro site até identidade visual, loja virtual e manutenção mensal.</p>
+      </div>
+
+      <!-- SERVIÇO PRINCIPAL EM DESTAQUE -->
+      <div class="featured-service">
+        <div>
+          <span class="pill">⭐ Serviço Principal</span>
+          <h3>1. Criação de Sites Profissionais</h3>
+          <p class="featured-desc">
+            Desenvolvimento sob medida para apresentar sua marca com autoridade, gerar confiança e transformar visitas em pedidos de orçamento todos os dias.
+          </p>
+
+          <div class="types-list">
+            <span class="type-chip">🏢 Sites Institucionais</span>
+            <span class="type-chip">🏪 Pequenos Negócios</span>
+            <span class="type-chip">🎯 Landing Pages</span>
+            <span class="type-chip">🎨 Portfólios</span>
+            <span class="type-chip">⚖️ Profissionais Liberais (Advogados, Médicos, etc.)</span>
+          </div>
+
+          <a href="#contato" class="btn btn-primary" onclick="selectService('Criação de Site Profissional')">Solicitar Meu Site</a>
+        </div>
+
+        <div class="included-box">
+          <div class="prazo-badge">⏱️ Prazo médio: 3 a 7 dias úteis</div>
+          <h4>O que já está incluso em todo site:</h4>
+          <ul class="check-list">
+            <li><span class="check">✓</span> Design moderno adaptado para celular, tablet e computador</li>
+            <li><span class="check">✓</span> Botão flutuante de WhatsApp e formulário de contato</li>
+            <li><span class="check">✓</span> Estrutura rápida e otimizada para carregamento leve</li>
+            <li><span class="check">✓</span> Configuração de domínio (.com.br ou .com) e certificado SSL</li>
+            <li><span class="check">✓</span> Exemplos de modelos prontos para você escolher o estilo</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- OUTROS 7 SERVIÇOS DO CATÁLOGO -->
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">🛒</div>
+          <h3>2. Desenvolvimento de Lojas Virtuais</h3>
+          <p>Venda seus produtos físicos ou digitais 24 horas por dia com estrutura completa e fácil de usar.</p>
+          <ul>
+            <li>Loja completa com carrinho de compras</li>
+            <li>Pagamento integrado (Pix, cartão e boleto)</li>
+            <li>Catálogo organizado por categorias</li>
+            <li>Painel simples para você gerenciar pedidos e produtos</li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🛡️</div>
+          <h3>3. Hospedagem e Manutenção Mensal</h3>
+          <p>Deixe a parte técnica comigo e mantenha seu site sempre no ar, seguro e atualizado.</p>
+          <ul>
+            <li>Atualizações técnicas e pequenos ajustes de texto/foto</li>
+            <li>Segurança e certificado SSL sempre ativos</li>
+            <li>Backups periódicos do seu site</li>
+            <li>Suporte e monitoramento contínuo</li>
+          </ul>
+          <span class="price-tag">A partir de R$ 20 a R$ 50/mês</span>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🎨</div>
+          <h3>4. Criação de Identidade Visual</h3>
+          <p>Visual profissional e padronizado para sua marca transmitir credibilidade logo no primeiro olhar.</p>
+          <ul>
+            <li>Logotipo simples, limpo e versátil</li>
+            <li>Definição de paleta de cores da marca</li>
+            <li>Escolha de tipografia (fontes)</li>
+            <li>Kit básico de identidade para redes sociais</li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🔍</div>
+          <h3>5. SEO Básico</h3>
+          <p>Configurações essenciais para que o Google entenda e exiba seu site nas buscas locais.</p>
+          <ul>
+            <li>Otimização de títulos e cabeçalhos</li>
+            <li>Descrições estratégicas (Meta Tags)</li>
+            <li>Otimização de velocidade de carregamento</li>
+            <li>Indexação oficial no Google Search Console</li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">✍️</div>
+          <h3>6. Edição e Criação de Conteúdo</h3>
+          <p>Não sabe o que escrever no site? Eu estruturo e escrevo os textos focados em convencer seu cliente.</p>
+          <ul>
+            <li>Textos institucionais (Quem Somos, Missão)</li>
+            <li>Descrições persuasivas dos seus serviços</li>
+            <li>Biografias profissionais para especialistas</li>
+            <li>Revisão e organização clara do conteúdo</li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">📱</div>
+          <h3>7. Integração com Redes Sociais</h3>
+          <p>Conecte seu site aos seus canais de atendimento e prepare sua estrutura para anúncios pagos.</p>
+          <ul>
+            <li>Botões sociais estratégicos</li>
+            <li>Chat direto para o WhatsApp</li>
+            <li>Integração com feed ou perfil do Instagram</li>
+            <li>Instalação do Pixel do Facebook (para anúncios)</li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">✉️</div>
+          <h3>8. E-mail Profissional</h3>
+          <p>Passe muito mais credibilidade enviando orçamentos com o domínio próprio da sua empresa.</p>
+          <ul>
+            <li>Configuração de <strong>contato@suaempresa.com</strong></li>
+            <li>Criação de <strong>suporte@suaempresa.com</strong></li>
+            <li>Acesso fácil pelo celular ou computador</li>
+            <li>Configuração anti-spam básica</li>
+          </ul>
+        </div>
+
+        <div class="service-card service-card-highlight">
+          <div class="service-icon">💡</div>
+          <h3>Precisa de algo sob medida?</h3>
+          <p>Combinamos os serviços acima de acordo com o momento atual do seu negócio, sem você pagar por recursos que não vai usar agora.</p>
+          <ul>
+            <li>Orçamento transparente sem letras miúdas</li>
+            <li>Pagamento facilitado (entrada + entrega)</li>
+            <li>Propriedade 100% sua sobre o domínio e site</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- SERVIÇOS EXTRAS -->
+      <div class="extras-banner">
+        <h3>🎯 Serviços Extras para Turbinar seu Pacote</h3>
+        <p>Adicione soluções complementares e tenha uma estrutura digital completa em um só lugar:</p>
+        <div class="extras-grid">
+          <div class="extra-item"><span>🚀</span> Landing pages exclusivas para anúncios</div>
+          <div class="extra-item"><span>📈</span> Consultoria de marketing digital</div>
+          <div class="extra-item"><span>📍</span> Configuração de Google Meu Negócio</div>
+          <div class="extra-item"><span>📣</span> Criação de anúncios básicos (Facebook/Instagram)</div>
+          <div class="extra-item"><span>🎓</span> Treinamento prático para você usar o site</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFÓLIO -->
+  <section id="portfolio" class="portfolio-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">Exemplos de Modelos</span>
+        <h2>Portfólio & Modelos Demonstrativos</h2>
+        <p>Conheça alguns estilos de projetos que posso adaptar com as cores, fotos e textos do seu negócio.</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">Todos os Modelos</button>
+        <button class="filter-btn" data-filter="liberal">Profissionais Liberais</button>
+        <button class="filter-btn" data-filter="negocios">Pequenos Negócios</button>
+        <button class="filter-btn" data-filter="landing">Landing Pages</button>
+        <button class="filter-btn" data-filter="loja">Lojas Virtuais</button>
+      </div>
+
+      <div class="portfolio-grid" id="portfolioGrid">
+        <!-- Item 1 -->
+        <div class="portfolio-card" data-category="liberal">
+          <div class="portfolio-thumb thumb-law">
+            <span class="thumb-tag">Profissionais Liberais</span>
+            <div class="thumb-preview">
+              <strong>Silva & Mendes Advocacia</strong>
+              <span>Site Institucional + Agendamento</span>
+            </div>
+          </div>
+          <div class="portfolio-body">
+            <h3>Escritório de Advocacia</h3>
+            <p>Layout sóbrio e elegante com áreas de atuação, biografia dos sócios e botão direto para consulta no WhatsApp.</p>
+            <div class="portfolio-footer">
+              <span>Entrega: ~4 dias</span>
+              <button class="btn-link" onclick="openPreview('Escritório de Advocacia', 'Modelo institucional ideal para advogados, contadores e consultores. Inclui apresentação de áreas de atuação, perfil profissional, perguntas frequentes e integração com WhatsApp.', 'Pacote Profissional')">Ver Detalhes →</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="portfolio-card" data-category="negocios">
+          <div class="portfolio-thumb thumb-clinic">
+            <span class="thumb-tag">Pequenos Negócios</span>
+            <div class="thumb-preview">
+              <strong>Clínica OdontoPrime</strong>
+              <span>Site Completo + Google Maps</span>
+            </div>
+          </div>
+          <div class="portfolio-body">
+            <h3>Clínica Odontológica & Estética</h3>
+            <p>Página clara com lista de tratamentos, fotos da estrutura, avaliações de pacientes e localização integrada.</p>
+            <div class="portfolio-footer">
+              <span>Entrega: ~5 dias</span>
+              <button class="btn-link" onclick="openPreview('Clínica Odontológica & Estética', 'Estrutura pensada para clínicas, consultórios e salões. Destaca procedimentos, depoimentos de clientes, mapa de localização e agendamento rápido pelo WhatsApp.', 'Pacote Profissional')">Ver Detalhes →</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="portfolio-card" data-category="landing">
+          <div class="portfolio-thumb thumb-lp">
+            <span class="thumb-tag">Landing Page</span>
+            <div class="thumb-preview">
+              <strong>AutoClean Estética Automotiva</strong>
+              <span>Página de Alta Conversão</span>
+            </div>
+          </div>
+          <div class="portfolio-body">
+            <h3>Landing Page para Serviços Locais</h3>
+            <p>Página única focada em converter visitantes vindos do Instagram e Google Ads em pedidos de orçamento.</p>
+            <div class="portfolio-footer">
+              <span>Entrega: ~3 dias</span>
+              <button class="btn-link" onclick="openPreview('Landing Page para Serviços Locais', 'Página direta ao ponto com oferta principal, galeria antes/depois, benefícios, Pixel do Facebook instalado e chamadas estratégicas para o WhatsApp.', 'Pacote Básico')">Ver Detalhes →</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="portfolio-card" data-category="loja">
+          <div class="portfolio-thumb thumb-store">
+            <span class="thumb-tag">Loja Virtual</span>
+            <div class="thumb-preview">
+              <strong>UrbanFit Store</strong>
+              <span>E-commerce Completo + Pix</span>
+            </div>
+          </div>
+          <div class="portfolio-body">
+            <h3>Loja Virtual de Moda & Acessórios</h3>
+            <p>Catálogo completo com variações de tamanho/cor, carrinho de compras, cálculo de frete e pagamento online.</p>
+            <div class="portfolio-footer">
+              <span>Entrega: ~7 dias</span>
+              <button class="btn-link" onclick="openPreview('Loja Virtual de Moda & Acessórios', 'Loja virtual completa com painel administrativo para cadastrar produtos, gerenciar estoque, receber por Pix ou cartão e acompanhar pedidos.', 'Pacote Premium')">Ver Detalhes →</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="portfolio-card" data-category="liberal">
+          <div class="portfolio-thumb thumb-med">
+            <span class="thumb-tag">Saúde & Bem-Estar</span>
+            <div class="thumb-preview">
+              <strong>Dra. Camila Rocha • Nutrição</strong>
+              <span>Portfólio + Atendimento Online</span>
+            </div>
+          </div>
+          <div class="portfolio-body">
+            <h3>Nutricionista / Psicólogo / Médico</h3>
+            <p>Design acolhedor e moderno explicando como funciona a consulta presencial e online, com link direto na bio.</p>
+            <div class="portfolio-footer">
+              <span>Entrega: ~3 dias</span>
+              <button class="btn-link" onclick="openPreview('Nutricionista / Psicólogo / Médico', 'Ideal para profissionais da saúde que divulgam no Instagram e precisam de um site profissional para passar credibilidade e converter seguidores em pacientes.', 'Pacote Básico')">Ver Detalhes →</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="portfolio-card" data-category="negocios">
+          <div class="portfolio-thumb thumb-port">
+            <span class="thumb-tag">Portfólio Profissional</span>
+            <div class="thumb-preview">
+              <strong>Studio Arquitetura & Interiores</strong>
+              <span>Galeria de Projetos + Contato</span>
+            </div>
+          </div>
+          <div class="portfolio-body">
+            <h3>Portfólio para Arquitetos e Prestadores</h3>
+            <p>Galeria visual organizada para exibir obras, reformas e projetos realizados com formulário de briefing.</p>
+            <div class="portfolio-footer">
+              <span>Entrega: ~4 dias</span>
+              <button class="btn-link" onclick="openPreview('Portfólio para Arquitetos e Prestadores', 'Vitrine visual para profissionais que vendem através de fotos de trabalhos realizados, como arquitetos, fotógrafos, marcenarias e construtoras.', 'Pacote Profissional')">Ver Detalhes →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANOS E PREÇOS -->
+  <section id="planos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">Planos e Preços</span>
+        <h2>Escolha o pacote ideal para o seu momento</h2>
+        <p>Pacotes transparentes e sem surpresas. Também monto propostas personalizadas caso precise de algo específico.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Pacote 1 -->
+        <div class="price-card">
+          <span class="plan-name">Pacote 1 — Básico</span>
+          <p class="plan-sub">Ideal para quem está começando e quer marcar presença profissional rápido.</p>
+          <div class="plan-price">R$ 497 <span>/ pagamento único</span></div>
+          <div class="plan-note">Ou parcelado • Entrega em até 3 dias úteis</div>
+
+          <ul class="plan-features">
+            <li><span class="check">✓</span> Site simples de página única (Landing Page)</li>
+            <li><span class="check">✓</span> Design responsivo (celular e computador)</li>
+            <li><span class="check">✓</span> Botão direto para WhatsApp</li>
+            <li><span class="check">✓</span> SEO básico (títulos, descrição e indexação)</li>
+            <li><span class="check">✓</span> Integração com redes sociais</li>
+          </ul>
+
+          <button class="btn btn-outline plan-btn" onclick="selectPlan('Pacote 1 — Básico (R$ 497)')">Escolher Pacote Básico</button>
+        </div>
+
+        <!-- Pacote 2 (Mais Vendido) -->
+        <div class="price-card popular">
+          <div class="popular-badge">🔥 Mais Vendido</div>
+          <span class="plan-name">Pacote 2 — Profissional</span>
+          <p class="plan-sub">A escolha completa para empresas e profissionais liberais atraírem clientes.</p>
+          <div class="plan-price">R$ 897 <span>/ pagamento único</span></div>
+          <div class="plan-note">+ R$ 35/mês de manutenção (1º mês grátis)</div>
+
+          <ul class="plan-features">
+            <li><span class="check">✓</span> Site completo (até 5 seções ou páginas)</li>
+            <li><span class="check">✓</span> Criação/revisão dos textos do site</li>
+            <li><span class="check">✓</span> SEO básico + Google Meu Negócio configurado</li>
+            <li><span class="check">✓</span> E-mail profissional (contato@suaempresa.com)</li>
+            <li><span class="check">✓</span> WhatsApp + Pixel do Facebook integrado</li>
+            <li><span class="check">✓</span> Hospedagem, segurança, backups e suporte</li>
+          </ul>
+
+          <button class="btn btn-primary plan-btn" onclick="selectPlan('Pacote 2 — Profissional (R$ 897)')">Escolher Pacote Profissional</button>
+        </div>
+
+        <!-- Pacote 3 -->
+        <div class="price-card">
+          <span class="plan-name">Pacote 3 — Premium</span>
+          <p class="plan-sub">Para negócios maiores que querem vender online com marca forte e anúncios.</p>
+          <div class="plan-price">R$ 1.497 <span>/ pagamento único</span></div>
+          <div class="plan-note">Inclui treinamento completo de gestão</div>
+
+          <ul class="plan-features">
+            <li><span class="check">✓</span> Site completo + Loja Virtual com carrinho</li>
+            <li><span class="check">✓</span> Pagamento integrado (Pix, cartão e boleto)</li>
+            <li><span class="check">✓</span> Painel para você gerenciar produtos e pedidos</li>
+            <li><span class="check">✓</span> Identidade visual básica (logo, cores e kit social)</li>
+            <li><span class="check">✓</span> Configuração inicial de anúncios (Meta Ads)</li>
+            <li><span class="check">✓</span> E-mail profissional + SEO + Treinamento</li>
+          </ul>
+
+          <button class="btn btn-outline plan-btn" onclick="selectPlan('Pacote 3 — Premium (R$ 1.497)')">Escolher Pacote Premium</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE MIM -->
+  <section id="sobre" class="about-section">
+    <div class="container about-grid">
+      <div class="about-card">
+        <div class="avatar">👨‍💻</div>
+        <h3>Atendimento direto com quem cria o seu projeto</h3>
+        <p>Sem intermediários, sem termos técnicos complicados e com foco total no que realmente importa: fazer seu negócio parecer profissional e gerar contatos reais.</p>
+        <div class="about-tags">
+          <span>Foco em Resultado</span>
+          <span>Entrega Rápida</span>
+          <span>Linguagem Simples</span>
+          <span>Suporte Humano</span>
+        </div>
+      </div>
+
+      <div class="about-content">
+        <span class="section-kicker">Sobre Mim & Como Trabalho</span>
+        <h2>Seu parceiro digital para colocar sua empresa na internet sem dor de cabeça</h2>
+        <p>
+          Muitos pequenos negócios e profissionais perdem clientes todos os dias porque não têm um site profissional ou dependem apenas do Instagram para passar credibilidade.
+        </p>
+        <p>
+          Meu trabalho é resolver isso de forma rápida e acessível: eu cuido desde a estrutura visual e escrita dos textos até a publicação, configuração de e-mail profissional e integração com seu WhatsApp.
+        </p>
+
+        <div class="steps">
+          <div class="step">
+            <div class="step-num">1</div>
+            <div>
+              <strong>Conversa rápida e escolha do modelo</strong>
+              <span>Entendo seu negócio, seu público e definimos o pacote ideal pelo WhatsApp.</span>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">2</div>
+            <div>
+              <strong>Criação e aprovação visual</strong>
+              <span>Monto a estrutura com suas cores, textos e fotos para você acompanhar e aprovar.</span>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">3</div>
+            <div>
+              <strong>Publicação e entrega funcionando</strong>
+              <span>Coloco seu site no ar com domínio próprio, WhatsApp ativo e SEO configurado.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">Vamos Conversar</span>
+        <h2>Peça seu orçamento sem compromisso</h2>
+        <p>Preencha os dados abaixo para enviar direto no meu WhatsApp ou clique no botão de atendimento imediato.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Pronto para tirar seu site do papel?</h3>
+          <p>Me mande uma mensagem contando qual é o seu negócio. Se quiser, já posso te mostrar uma ideia de estrutura antes mesmo de fecharmos.</p>
+
+          <div class="contact-methods">
+            <a href="#" class="method-item js-whatsapp-direct" target="_blank" rel="noopener">
+              <div class="method-icon">💬</div>
+              <div>
+                <strong>Chamar no WhatsApp Agora</strong>
+                <span>Resposta rápida em horário comercial</span>
+              </div>
+            </a>
+
+            <div class="method-item">
+              <div class="method-icon">✉️</div>
+              <div>
+                <strong class="js-email-text">contato@studiowebdigital.com.br</strong>
+                <span>Envio de briefings e propostas formais</span>
+              </div>
+            </div>
+
+            <div class="method-item">
+              <div class="method-icon">🌎</div>
+              <div>
+                <strong>Atendimento 100% Online</strong>
+                <span>Para empresas e profissionais de todo o Brasil</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="budgetForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nome">Seu Nome *</label>
+              <input type="text" id="nome" placeholder="Ex: João Silva" required />
+            </div>
+            <div class="form-group">
+              <label for="negocio">Nome do Negócio / Área *</label>
+              <input type="text" id="negocio" placeholder="Ex: Clínica Odonto / Advocacia" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="servico">Serviço ou Pacote de Interesse</label>
+              <select id="servico">
+                <option value="Pacote 2 — Profissional (R$ 897)">Pacote 2 — Profissional (Mais Vendido)</option>
+                <option value="Pacote 1 — Básico (R$ 497)">Pacote 1 — Básico</option>
+                <option value="Pacote 3 — Premium (R$ 1.497)">Pacote 3 — Premium (Site + Loja + Logo)</option>
+                <option value="Criação de Site Profissional">Apenas Criação de Site / Landing Page</option>
+                <option value="Loja Virtual">Desenvolvimento de Loja Virtual</option>
+                <option value="Hospedagem e Manutenção Mensal">Hospedagem e Manutenção Mensal</option>
+                <option value="Identidade Visual / SEO / E-mail">Identidade Visual / SEO / E-mail Profissional</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="whatsappCliente">Seu WhatsApp</label>
+              <input type="tel" id="whatsappCliente" placeholder="(00) 90000-0000" />
+            </div>
+          </div>
+
+          <div class="form-group form-group-spaced">
+            <label for="mensagem">Conte rapidamente o que você precisa</label>
+            <textarea id="mensagem" placeholder="Ex: Preciso de um site para divulgar meus serviços e receber contatos no WhatsApp..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-whatsapp">
+            💬 Enviar Pedido pelo WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> <strong class="js-brand-name">StudioWeb Digital</strong> — Criação de Sites, Lojas Virtuais e Soluções Digitais.</div>
+      <div>Todos os direitos reservados.</div>
+    </div>
+  </footer>
+
+  <!-- BOTÃO FLUTUANTE WHATSAPP -->
+  <a href="#" class="wa-float js-whatsapp-direct" target="_blank" rel="noopener" aria-label="Falar no WhatsApp" title="Falar no WhatsApp">
+    💬
+  </a>
+
+  <!-- MODAL DE DETALHES DO PORTFÓLIO -->
+  <div class="modal-backdrop" id="previewModal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="modalTitle">Detalhes do Modelo</h3>
+        <button class="modal-close" onclick="closePreview()" aria-label="Fechar">×</button>
+      </div>
+      <div class="modal-body">
+        <p id="modalDesc"></p>
+        <div class="modal-plan-box">
+          Pacote recomendado: <strong id="modalPlan"></strong>
+        </div>
+        <div class="modal-actions">
+          <button class="btn btn-primary modal-cta" id="modalCta">Quero um site nesse estilo</button>
+          <button class="btn btn-outline" onclick="closePreview()">Fechar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================
+    // CONFIGURAÇÃO RÁPIDA: Altere seus dados aqui em 10 segundos!
+    // =========================================================
+    const CONFIG = {
+      brandName: "StudioWeb Digital",
+      whatsappNumber: "5511999999999", // Coloque DDI + DDD + Número (apenas números)
+      email: "contato@studiowebdigital.com.br"
+    };
+
+    // Aplica configurações na página
+    document.querySelectorAll(".js-brand-name").forEach(el => el.textContent = CONFIG.brandName);
+    document.querySelectorAll(".js-email-text").forEach(el => el.textContent = CONFIG.email);
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const defaultWaText = encodeURIComponent(`Olá! Vi seu catálogo de sites (${CONFIG.brandName}) e gostaria de saber mais sobre como criar um site para o meu negócio.`);
+    document.querySelectorAll(".js-whatsapp-direct").forEach(link => {
+      link.href = `https://wa.me/${CONFIG.whatsappNumber}?text=${defaultWaText}`;
+    });
+
+    // Menu Mobile
+    const mobileToggle = document.getElementById("mobileToggle");
+    const navLinks = document.getElementById("navLinks");
+    mobileToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("open");
+    });
+    navLinks.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => navLinks.classList.remove("open"));
+    });
+
+    // Filtro do Portfólio
+    const filterBtns = document.querySelectorAll(".filter-btn");
+    const portfolioCards = document.querySelectorAll(".portfolio-card");
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        filterBtns.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        const filter = btn.dataset.filter;
+
+        portfolioCards.forEach(card => {
+          if (filter === "all" || card.dataset.category === filter) {
+            card.style.display = "flex";
+          } else {
+            card.style.display = "none";
+          }
+        });
+      });
+    });
+
+    // Selecionar Pacote ou Serviço e rolar até o formulário
+    function selectPlan(planValue) {
+      const select = document.getElementById("servico");
+      for (let i = 0; i < select.options.length; i++) {
+        if (select.options[i].value === planValue) {
+          select.selectedIndex = i;
+          break;
+        }
+      }
+      document.getElementById("contato").scrollIntoView({ behavior: "smooth" });
+      document.getElementById("nome").focus();
+    }
+
+    function selectService(serviceValue) {
+      selectPlan(serviceValue);
+    }
+
+    // Envio do Formulário direto para o WhatsApp
+    document.getElementById("budgetForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const nome = document.getElementById("nome").value.trim();
+      const negocio = document.getElementById("negocio").value.trim();
+      const servico = document.getElementById("servico").value;
+      const whatsappCliente = document.getElementById("whatsappCliente").value.trim();
+      const mensagem = document.getElementById("mensagem").value.trim();
+
+      let texto = `Olá! Gostaria de solicitar um orçamento de site:\n\n`;
+      texto += `*Nome:* ${nome}\n`;
+      texto += `*Negócio/Área:* ${negocio}\n`;
+      texto += `*Interesse:* ${servico}\n`;
+      if (whatsappCliente) texto += `*Meu WhatsApp:* ${whatsappCliente}\n`;
+      if (mensagem) texto += `*Detalhes:* ${mensagem}\n`;
+
+      const url = `https://wa.me/${CONFIG.whatsappNumber}?text=${encodeURIComponent(texto)}`;
+      window.open(url, "_blank", "noopener");
+    });
+
+    // Modal de Preview do Portfólio
+    const modal = document.getElementById("previewModal");
+    function openPreview(title, desc, recommendedPlan) {
+      document.getElementById("modalTitle").textContent = title;
+      document.getElementById("modalDesc").textContent = desc;
+      document.getElementById("modalPlan").textContent = recommendedPlan;
+      document.getElementById("modalCta").onclick = function () {
+        closePreview();
+        document.getElementById("mensagem").value = `Gostei do modelo "${title}" do portfólio e quero fazer um parecido para o meu negócio.`;
+        document.getElementById("contato").scrollIntoView({ behavior: "smooth" });
+        document.getElementById("nome").focus();
+      };
+      modal.classList.add("open");
+    }
+
+    function closePreview() {
+      modal.classList.remove("open");
+    }
+
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) closePreview();
+    });
+  </script>
+</body>
+</html>
